@@ -24,3 +24,68 @@
 .project-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .project-note{color:var(--muted);font-size:.82rem;text-align:center;margin-top:26px}
 @media(max-width:650px){.project-gallery{grid-template-columns:1fr}.project-card{padding:20px}.project-topline{font-size:.64rem}}
+
+/* Step 8 — certifications, education and contact details */
+.credentials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.credential-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 8px 26px rgba(28,55,90,.04)}
+.featured-credential{border-color:#c9dcf5;background:linear-gradient(145deg,#fff,#f5f9ff)}
+.credential-label{color:var(--blue);font-size:.68rem;font-weight:800;letter-spacing:.11em}
+.credential-mark{display:grid;place-items:center;width:44px;height:44px;margin:18px 0 12px;border-radius:12px;background:#eaf3ff;color:var(--blue);font-family:"Manrope",sans-serif;font-size:1.7rem;font-weight:800}
+.credential-card h3{font-family:"Manrope",sans-serif;font-size:1.12rem;line-height:1.35;margin:13px 0 8px}
+.credential-card p{color:var(--muted);font-size:.9rem;margin:7px 0}
+.credential-code{font-weight:700;color:#315b8d!important}
+.credential-meta{font-size:.82rem!important}
+.credential-note{color:var(--muted);font-size:.82rem;margin-top:18px}
+@media(max-width:900px){.credentials-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.credentials-grid{grid-template-columns:1fr}}
+
+
+/* Step 8 visual refresh — clean white, warm red and soft neutral surfaces */
+:root{
+  --ink:#171717;
+  --muted:#66666b;
+  --blue:#d83b32;
+  --blue-dark:#b92e28;
+  --pale:#f7f6f5;
+  --line:#e8e5e3;
+  --white:#ffffff;
+}
+body{background:#fff;color:var(--ink)}
+.site-header{background:rgba(255,255,255,.96);border-bottom:1px solid #efedeb}
+.brand{letter-spacing:.02em;color:#d83b32;border:1.5px solid #d83b32;border-radius:6px;padding:5px 12px}
+.brand span{color:#171717}
+.nav-links a{color:#292929}
+.nav-links a:hover,.nav-links a:focus-visible{color:#d83b32}
+.nav-links a[aria-current="page"]{color:#d83b32}
+.eyebrow,.section-kicker{color:#d83b32}
+h1 span{color:#d83b32}
+.hero-copy h2{color:#242424}
+.button{border-radius:5px}
+.button-primary{background:#d83b32;box-shadow:0 7px 18px rgba(216,59,50,.15)}
+.button-primary:hover{background:#b92e28}
+.button-secondary{color:#d83b32;border:1.5px solid #d83b32;background:#fff}
+.button-secondary:hover{background:#fff6f5;border-color:#b92e28;color:#b92e28}
+.photo-frame{border-color:#ece8e6;background:linear-gradient(145deg,#f0eeee,#fff);box-shadow:0 22px 52px rgba(30,25,24,.10)}
+.section-soft{background:#f8f7f6;border-color:#efedeb}
+.info-card,.skill-card{border-color:#ebe8e6;box-shadow:0 8px 24px rgba(25,20,18,.035)}
+.card-label{color:#d83b32}
+.skill-icon{background:#f5e9e7;color:#c9342c}
+.contact-section{background:#f8f7f6}
+.contact-links a{border-color:#e4d6d3;color:#c9342c;background:#fff}
+.contact-links a:hover{border-color:#d83b32;color:#a92b25;background:#fff8f7}
+.footer{border-top:1px solid #efedeb;background:#fff}
+.project-card{border-color:#ebe8e6;box-shadow:0 12px 34px rgba(25,20,18,.045)}
+.project-topline{color:#d83b32}
+.tag-list span{background:#f8eeec;color:#a9322b;border-color:#f0dcd8}
+.project-gallery figure{border-color:#ebe8e6}
+.certification-card{display:grid;grid-template-columns:minmax(160px,230px) 1fr;align-items:center;gap:clamp(22px,4vw,48px);padding:clamp(24px,4vw,42px);background:#fff;border:1px solid #ebe5e3;border-radius:16px;box-shadow:0 14px 38px rgba(35,24,22,.055)}
+.certification-badge-wrap{display:grid;place-items:center;padding:16px;background:#f7f5f4;border-radius:14px}
+.certification-badge{display:block;width:min(100%,190px);height:auto}
+.certification-label{font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#d83b32}
+.certification-content h3{font-family:"Manrope",sans-serif;font-size:clamp(1.5rem,3vw,2.15rem);margin:9px 0 4px;line-height:1.2}
+.certification-content p{color:var(--muted);margin:8px 0}
+.certification-exam{font-weight:700;color:#333!important}
+.certification-description{max-width:680px}
+.certification-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.certification-footnote{font-size:.82rem;color:var(--muted);margin:16px 0 0}
+@media(max-width:650px){.certification-card{grid-template-columns:1fr}.certification-badge-wrap{max-width:230px;margin:0 auto;width:100%}.certification-actions .button{width:100%}}

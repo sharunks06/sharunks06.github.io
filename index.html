@@ -183,8 +183,59 @@
         <p class="section-kicker">HANDS-ON WORK</p>
         <div class="section-heading">
           <h2>Featured projects</h2>
-          <p>Project details, screenshots and repository links will be added in the next step.</p>
+          <p>Practical projects demonstrating endpoint administration, troubleshooting, security monitoring and investigation.</p>
         </div>
+
+        <article class="project-card">
+          <div class="project-topline"><span class="project-type">IT SUPPORT & ENDPOINT MANAGEMENT</span><span class="project-number">PROJECT 01</span></div>
+          <h3>ITAssist – Enterprise IT Support & Endpoint Management Toolkit</h3>
+          <p class="project-summary">A Python and PowerShell-based toolkit that brings together endpoint inventory, system health checks, network diagnostics, Windows security auditing, event-log analysis and report generation in an interactive dashboard.</p>
+          <div class="tag-list"><span>Windows 10/11</span><span>PowerShell</span><span>Python</span><span>Streamlit</span><span>Pandas</span><span>Psutil</span></div>
+          <ul class="project-features">
+            <li>Collects computer, operating system, processor, memory and disk information.</li>
+            <li>Displays CPU, RAM and disk utilisation with basic health status.</li>
+            <li>Tests DNS resolution and internet connectivity.</li>
+            <li>Checks Windows Defender, Firewall and BitLocker status.</li>
+            <li>Collects Windows events and supports CSV/system-health reports.</li>
+          </ul>
+          <h4 class="gallery-heading">Application screenshots</h4>
+          <div class="project-gallery">
+            <figure><img src="assets/projects/itassist-dashboard.webp" alt="ITAssist interactive dashboard"><figcaption>Dashboard</figcaption></figure>
+            <figure><img src="assets/projects/itassist-system-inventory.webp" alt="ITAssist hardware and software inventory"><figcaption>System inventory</figcaption></figure>
+            <figure><img src="assets/projects/itassist-system-health.webp" alt="ITAssist system health monitoring"><figcaption>System health</figcaption></figure>
+            <figure><img src="assets/projects/itassist-network-diagnostics.webp" alt="ITAssist network diagnostics results"><figcaption>Network diagnostics</figcaption></figure>
+            <figure><img src="assets/projects/itassist-security-audit.webp" alt="ITAssist Windows security audit"><figcaption>Security audit</figcaption></figure>
+            <figure><img src="assets/projects/itassist-event-log-analyzer.webp" alt="ITAssist Windows event log analyzer"><figcaption>Event log analyzer</figcaption></figure>
+            <figure><img src="assets/projects/itassist-reports.webp" alt="ITAssist report generation screen"><figcaption>Reports</figcaption></figure>
+          </div>
+          <div class="project-actions"><a class="button button-primary" href="https://github.com/sharunks06/ITAssist-Endpoint-Management" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline"><span class="project-type">SECURITY MONITORING & SIEM</span><span class="project-number">PROJECT 02</span></div>
+          <h3>SOC Home Lab – Wazuh SIEM</h3>
+          <p class="project-summary">A home lab built to simulate core Security Operations Centre workflows. Wazuh SIEM runs on Ubuntu Server and receives telemetry from a Windows 11 endpoint using the Wazuh Agent and Sysmon. The lab is used to review security alerts and document investigations.</p>
+          <div class="tag-list"><span>Wazuh SIEM</span><span>Ubuntu Server</span><span>Windows 11</span><span>Wazuh Agent</span><span>Sysmon</span><span>PowerShell</span></div>
+          <ul class="project-features">
+            <li>Deployed Wazuh components on an Ubuntu Server.</li>
+            <li>Connected and monitored a Windows endpoint using the Wazuh Agent.</li>
+            <li>Configured Sysmon to provide enhanced Windows event telemetry.</li>
+            <li>Reviewed process and command execution alerts.</li>
+            <li>Tested File Integrity Monitoring (FIM) and documented investigation findings.</li>
+          </ul>
+          <h4 class="gallery-heading">Lab screenshots</h4>
+          <div class="project-gallery wazuh-gallery">
+            <figure><img src="assets/projects/wazuh-agent-connected.png" alt="Wazuh dashboard showing a connected Windows endpoint agent"><figcaption>Agent connected</figcaption></figure>
+            <figure><img src="assets/projects/wazuh-sysmon-installed.webp" alt="Wazuh event details from Sysmon"><figcaption>Sysmon event telemetry</figcaption></figure>
+            <figure><img src="assets/projects/wazuh-fim-detection.png" alt="Wazuh File Integrity Monitoring detection"><figcaption>File Integrity Monitoring</figcaption></figure>
+            <figure><img src="assets/projects/wazuh-investigation.png" alt="Wazuh security alert investigation details"><figcaption>Alert investigation</figcaption></figure>
+          </div>
+          <div class="project-actions">
+            <a class="button button-primary" href="https://github.com/sharunks06/SOC-Home-Lab-Wazuh" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+            <a class="button button-secondary" href="https://github.com/sharunks06/SOC-Home-Lab-Wazuh/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read project documentation</a>
+          </div>
+        </article>
+        <p class="project-note">The screenshots show the projects running in the development lab. The projects are presented for demonstration and learning purposes.</p>
       </div>
     </section>
 
